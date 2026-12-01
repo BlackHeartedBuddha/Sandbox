@@ -14,8 +14,8 @@ def recv_all(sock, size):
     return buf
 
 def main():
-    host = '127.0.0.1'  # Replace with your server IP or hostname
-    port = 8080
+    host = '192.168.0.115'  # Replace with your server IP or hostname
+    port = 9090
 
     sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     sock.connect((host, port))
